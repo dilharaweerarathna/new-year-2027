@@ -1,0 +1,1 @@
+Image folders are reserved for any locally downloaded, licensed assets you choose to add. The starter website currently loads sample photos from Unsplash URLs and Google Fonts, so an internet connection is needed for those remote assets.
